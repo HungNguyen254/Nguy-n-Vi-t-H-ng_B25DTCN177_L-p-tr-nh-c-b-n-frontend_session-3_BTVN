@@ -13,59 +13,55 @@
         <input id="name" type="text" name="name">
         <br>
         <label for="dateofbirth">Ngày sinh:</label>
-        <input id="dateofbirth" type="date" name="dateofbirth">
+        <input id="dateofbirth" type="datetime" name="dateofbirth">
         <br>
         <label for="gender">Giới tính:</label>
-        <label><input type="radio" name="gender" value="male">Name</label>
+        <label><input type="radio" name="gender" value="male">Nam</label>
         <label><input type="radio" name="gender" value="female">Nữ</label>
         <br>
-        <label for="humanid">Số căn cước công dân:</label>
-        <input id="humanid" type="number" name="humanid" maxlength="12" pattern="[0-9]*" required>
-        <br>
-        <label for="availabledate">Ngày cấp:</label>
-        <input id="availabledate" type="date" name="availabledate">
-        <br>
-        <label for="placeofissue">Nơi cấp</label>
-        <input id="placeofissue" type="text" name="placeofissue">
-        <br>
-        <label for="telephone">số điện thoại:</label>
-        <input id="telephone" type="tel" name="telephone" pattern="[0-9]{11}" required>
+        <label for="telephone">Số điện thoại:</label>
+        <input id="telephone" type="tel" name="telephone" pattern="[0-9]*">
         <br>
         <label for="email">Email:</label>
         <input id="email" type="email" name="email" required>
         <br>
-        <label for="address">Địa chỉ thường trú:</label>
-        <textarea id="address" row="10" cols="15"></textarea>
+        <label for="companyname">Tên công ty:</label>
+        <input id="companyname" type="text" name="companyname">
         <br>
-        <label for="typehumanid">Loại căn cước công dân:</label>
-        <label><input type="radio" name="typehumanid" value="newtype">căn cước công dân mới</label>
-        <label><input type="radio" name="typehumanid" value="oldtype">căn cước công dân cũ</label>
-        <br>
-        <label for="race">Dân tộc:</label>
-        <input id="race" type="text" name="race">
-        <br>
-        <label for="regilion">Tôn giáo:</label>
-        <input id="regilion" type="text" name="regilion">
-        <br>
-        <label for="country">Quốc tịch:</label>
-        <input id="country" type="text" value="Việt Nam" readonly>
-        <br>
-        <label for="Parentname">Họ tên cha/mẹ:</label>
-        <input id="Parentname" type="text" name="Parentname">
-        <br>
-        <label for="Parenthumanid">số CMND/CCCD của cha/mẹ:</label>
-        <input id="Parenthumanid" type="number" name="Parenthumanid" pattern="[0-9]*">
-        <br>
-        <label for="city">Tỉnh/Thành phố:</label>
-        <select id="city" name="city">
-            <option value="HaNoi">Hà Nội</option>
-            <option value="TPHCM">Thành phố Hồ Chí Minh</option>
-            <option value="Dalat">Thành phố Đà Lạt</option>
-            <option value="Haiphong">Thành phố Hải Phòng</option>
-            <option value="DaNang">Thành phố Đà Năng</option>
+        <label for="roleincompany">Vai trò trong công ty:</label>
+        <select id="roleincompany" name="roleincompany">
+            <option value="CEO">Giám đốc điều hành(CEO)</option>
+            <option value="BOSS">Giám đốc</option>
+            <option value="leader">Trưởng phòng/Quản lý</option>
         </select>
         <br>
-        <button type="submit">Gửi thông tin</button>
+        <label for="sizeofcompany">Quy mô doanh nghiệp:</label>
+        <select id="sizeofcompany" name="sizeofcompany">
+            <option value="smallcompany">Doanh nghiệp nhỏ</option>
+            <option value="bigcompany">Doanh nghiệp lớn</option>
+        </select>
+        <br>
+        <label for="jobcompany">Ngành nghề công ty:</label>
+        <input id="jobcompany" type="text" name="jobcompany">
+        <br>
+        <label for="reason">Lý do tham gia câu lạc bộ:</label>
+        <textarea id="reason" row="10" cols="15"></textarea>
+        <br>
+        <label for="experientleader">Kinh nghiệm lãnh đạo</label>
+        <textarea id="experientleader" row="10" cols="15"></textarea>
+        <br>
+        <label for="goalwhenjoinclub">Mục tiêu khi tham gia câu lạc bộ:</label>
+        <textarea id="goalwhenjoinclub" row="10" cols="15"></textarea>
+        <br>
+        <label for="eventwanttojoin">Chương trình sự kiện mong muốn tham gia:</label>
+        <label><input type="checkbox" name="eventwanttojoin" value="networking">Networking</label>
+        <label><input type="checkbox" name="eventwanttojoin" value="Workshops">Workshops</label>
+        <label><input type="checkbox" name="eventwanttojoin" value="sportday">Hội thao</label>
+        <br>
+        <label for="Registertoannouncement">Đăng ký nhận bản tin:</label>
+        <label><input type="checkbox" name="Registertoannouncement" value="Yes">Có</label>
+        <br>
+        <button type="submit">Đăng ký hội viên</button>
     </form>
 </body>
 

@@ -6,17 +6,25 @@
     <title>Document</title>
 </head>
 <body>
-    <form action="http://myserver.com" method ="POST">
-        <p><strong>Form phản hồi về chất lượng học tập</strong></p>
-        <label for="quality">Đánh giá(1-5)</label>
-        <input id="quality" type ="number" name="quality" pattern="[1-5]{1}" placeholder="Điền từ 1-5 để đánh giá chất lượng" required>
+    <form action="http://myserver.com" method = "POST">
+        <h3>Form đặt mua Tài Liệu Lập trình</h3>
         <br>
+        <label for="book">Chọn tài liệu</label>
+        <select id="book" name="book">
+            <option value="HTML&CSSbook">Tài liệu môn HTML và CSS</option>
+            <option value="JSbook">Tài liệu môn Javascript</option>
+        </select>
         <br>
-        <label for="comment">Bình luận</label>
-        <textarea id="comment" row="5" cols="10" placeholder="Nhập bình luận của bạn tại đây"></textarea>
-        <!-- <input id="text" tupe="text" name="comment"> -->
-         <br>
-        <button type="submit">Gửi feedback</button>
+        <label for="amount">Số lượng:</label>
+        <input id="amount" type="number" name="amount" placeholder="chọn số lượng bạn muốn">
+        <br>
+        <label for="note">Ghi chú:</label>
+        <textarea id="note" row="10" cols="15" placeholder="để lại ghi chú"></textarea>
+        <br>
+        <label for="address">Địa chỉ giao hàng:</label>
+        <textarea id="address" row="15" cols="20" placeholder="để lại địa chỉ giao hàng"></textarea>
+        <br>
+        <button type="submit">Đặt mua</button>
     </form>
 </body>
 </html>
