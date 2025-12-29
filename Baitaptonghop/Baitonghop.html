@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <caption>Đăng ký sinh viên mới</caption>
+    <form action="http://Myserver.com" method="GET">
+        <label for="name">Họ và tên</label>
+        <input id="name" type="text" name="name">
+        <br>
+        <label for="dateofbirth">Ngày sinh đầy đủ:</label>
+        <input id="dateofbirth" type="date" name="dateofbirth">
+        <br>
+        <label for="dateofregisterschool">Tháng và năm nhập học:</label>
+        <input id="dateofregisterschool" type="month" name="dateofregisterschool">
+        <br>
+        <label for="studytime">Thời gian học:</label>
+        <input id="studytime" type="time" name="studytime">
+        <br>
+        <label for="gender">Giới tính:</label>
+        <label><input type="radio" name="gender" value="male">Nam</label>
+        <label><input type="radio" name="gender" value="female">Nữ</label>
+        <label><input type="radio" name="gender" value="other">Khác</label>
+        <br>
+        <label for="studentemail">Email sinh viên:</label>
+        <input id="studentemail" type="email" name="studentemail" required>
+        <br>
+        <label for="password">Mật khẩu:</label>
+        <input id="password" type="password" name="password" required>
+        <br>
+        <label for="goalstudy">Mục tiêu học tập:</label>
+        <textarea id="goalstudy" row="10" cols="15"></textarea>
+        <br>
+        <label for="addresstostudy">cơ sở:</label>
+        <select id="addresstostudy" name="addresstostudy">
+            <option value="HaNoi">Hà Nội</option>
+            <option value="TPHCM">Thành phố Hồ Chí Minh (Sài Gòn)</option>
+        </select>
+        <br>
+        <label for="studentpicture">Ảnh sinh viên:</label>
+        <input id="studentpicture" type="file" accept=".jpg,.jpeg,.png" required>
+        <br>
+        <label for="favoritesubject">Môn học yêu thích:</label>
+        <label><input type="checkbox" name="favoritesubject" value="match" checked>Toán</label>
+        <label><input type="checkbox" name="favoritesubject" value="English" checked>Tiếng anh</label>
+        <label><input type="checkbox" name="favoritesubject" value="Dev">Lập trình</label>
+        <label><input type="checkbox" name="favoritesubject" value="Physics">Vật lý</label>
+        <br>
+    <label for="progress">Tiến độ học tập:</label>
+    <input id="progress" type="range" name="progress">
+    <br>
+    <label for="yearofstudy">Năm học thứ:</label>
+    <input id="yearofstudy" type="number" name="yearofstudy" maxlenght="1" pattern="[1-5]*">
+    <br>
+    <label for="searchforsubject">Tìm kiếm khóa học:</label>
+    <input id="searchforsubject" type="search" name="searchforsubject">
+    <br>
+    <label for="favoritecolor">Màu sắc yêu thích:</label>
+    <input id="favoritecolor" type="color" name="favoritecolor">
+    <br>
+    <button type="reset">Hủy</button>
+    <button type="reset">Làm mới</button>
+    <button type="submit">Gửi</button>
+    </form>
+</body>
+
+</html>

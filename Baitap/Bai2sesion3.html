@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="http://myserver.com" method ="POST">
+        <p><strong>Form phản hồi về chất lượng học tập</strong></p>
+        <label for="quality">Đánh giá(1-5)</label>
+        <input id="quality" type ="number" name="quality" pattern="[1-5]{1}" placeholder="Điền từ 1-5 để đánh giá chất lượng" required>
+        <br>
+        <br>
+        <label for="comment">Bình luận</label>
+        <textarea id="comment" row="5" cols="10" placeholder="Nhập bình luận của bạn tại đây"></textarea>
+        <!-- <input id="text" tupe="text" name="comment"> -->
+         <br>
+        <button type="submit">Gửi feedback</button>
+    </form>
+</body>
+</html>
